@@ -1,0 +1,1 @@
+see https://github.com/tim-lebedkov/npackd/wiki
